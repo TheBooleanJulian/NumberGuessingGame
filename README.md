@@ -5,7 +5,7 @@
 **A classic number guessing game in Python — Julian's first program, rebuilt from TI-84 BASIC.**
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-00D4C8.svg)
+![License](https://img.shields.io/badge/license-AGPLv3%20%2B%20Commercial-00D4C8.svg)
 
 </div>
 
@@ -27,7 +27,11 @@ Originally written in September 2015 on a TI-84 graphic calculator as Julian's v
 |---|---|
 | Language | Python |
 
-## Quick Start
+## Screenshots
+
+_Screenshots coming soon._
+
+## Setup / Quick Start
 
 ```bash
 git clone https://github.com/TheBooleanJulian/NumberGuessingGame
@@ -35,14 +39,25 @@ cd NumberGuessingGame
 python "Number guessing game.py"
 ```
 
+## Status / Roadmap
+
+- [x] Core guessing loop with random number generation
+- [x] Non-integer input validation
+- [ ] Configurable range / difficulty
+- [ ] Automated tests
+
 ## Changelog
 
-- **2022** — README updated
-- **2019** — Initial Python implementation uploaded, with non-integer input safeguarding
+- **2026-07-18** — Expanded README with project overview, features, and quick start
+- **2022-06-07** — README updated
+- **2019-08-21** — Initial Python implementation uploaded, with non-integer input safeguarding
 
 ## License
 
-MIT
+This project is dual licensed.
+
+- Community Edition — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- Commercial License — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
 
 ---
 
