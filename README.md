@@ -31,7 +31,7 @@ Originally written in September 2015 on a TI-84 graphic calculator as Julian's v
 
 ## Screenshots
 
-_Screenshots coming soon._
+![A finished game in the terminal, won in five tries](docs/screenshots/game.png)
 
 ## Setup / Quick Start
 
